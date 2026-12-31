@@ -1,0 +1,11 @@
+node_modules/
+storage/
+web/dist/
+.env
+storage-backup*/
+*.zip
+*.log
+server-log.txt
+PASSWORD.txt
+
+tools/map-data/work/

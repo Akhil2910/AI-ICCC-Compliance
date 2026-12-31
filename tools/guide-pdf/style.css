@@ -1,0 +1,26 @@
+@page { size: A4; margin: 16mm 17mm 18mm;
+  @bottom-left { content: "AI-ICCC Khammam compliance monitoring. User guide 1.0.1"; font: 8pt Arial, sans-serif; color: #5b6b63; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt Arial, sans-serif; color: #5b6b63; } }
+html { font: 10.5pt/1.5 Arial, "Liberation Sans", sans-serif; color: #17231d; }
+body { margin: 0; max-width: none; padding: 0; }
+header#title-block-header { display: none; }
+header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5pt solid #0f5a3c; padding-bottom: 8pt; margin-bottom: 16pt; color: #0f5a3c; font-weight: 600; }
+header img { width: 46mm; border: 0; margin: 0; }
+h1 { font-size: 25pt; line-height: 1.15; margin: 0 0 6pt; }
+h2 { font-size: 16.5pt; line-height: 1.25; margin: 22pt 0 6pt; color: #0f5a3c; break-after: avoid; }
+h3 { font-size: 12pt; margin: 15pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+img { display: block; max-width: 100%; max-height: 108mm; width: auto; height: auto; margin: 6pt 0; border: 0.6pt solid #c4d0c9; border-radius: 4pt; box-sizing: border-box; }
+p:has(img) { break-inside: avoid; break-after: avoid; }
+p:has(+ ul), p:has(+ p img) { break-after: avoid; break-inside: avoid; }
+ol, ul { margin: 0 0 9pt; padding-left: 17pt; } li { margin: 0 0 3pt; break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9.5pt; }
+colgroup { display: none; }
+th, td { text-align: left; vertical-align: top; padding: 5pt 6pt; border-bottom: 0.6pt solid #c4d0c9; } th { border-bottom: 1.2pt solid #0f5a3c; }
+tr { break-inside: avoid; } thead { display: table-header-group; }
+table { break-inside: avoid; }
+img[src*='01-sign-in'] { max-height: 40mm; } img[src*='16-phone'] { max-height: 98mm; }
+h2:is([id^='4-'], [id^='6-'], [id^='7-'], [id^='12-']) { margin-top: 0; break-before: page; }
+code { font: 9pt "DejaVu Sans Mono", Consolas, monospace; background: #eef3f0; padding: 0 2pt; border-radius: 2pt; white-space: nowrap; }
+blockquote { margin: 8pt 0; padding: 7pt 10pt; background: #eef3f0; border-radius: 4pt; } blockquote p { margin: 0; }
+a { color: #0f5a3c; }

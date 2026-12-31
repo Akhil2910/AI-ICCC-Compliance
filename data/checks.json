@@ -1,0 +1,146 @@
+[
+ {
+  "no": 1,
+  "reform": "Minimal public disruption",
+  "text": "Every road or footpath opened for poles, cameras or fibre is restored",
+  "proof": "Before and after photos",
+  "scope": "ulb",
+  "when": "When work there ends",
+  "basis": "Contract: C1 p20"
+ },
+ {
+  "no": 2,
+  "reform": "Institutional strengthening",
+  "text": "Nodal officer named and ULB staff trained",
+  "proof": "Order, attendance sheet",
+  "scope": "ulb",
+  "when": "Once",
+  "basis": "Contract: RFP p28, p41"
+ },
+ {
+  "no": 3,
+  "reform": "Inclusive delivery (GEDSI)",
+  "text": "Women, older people and persons with disabilities are asked before pole sites are final (document with pictures being mandatory); the SOS unit is within easy reach with a clear approach; public messages are in Telugu and English",
+  "proof": "Document with pictures (mandatory)",
+  "scope": "ulb",
+  "when": "When its poles are up",
+  "basis": "Advice"
+ },
+ {
+  "no": 4,
+  "reform": "Traffic and safety",
+  "text": "Work sites are barricaded, and finished poles do not block the footpath or drivers' view",
+  "proof": "Photos",
+  "scope": "ulb",
+  "when": "When work there ends",
+  "basis": "Advice"
+ },
+ {
+  "no": 5,
+  "reform": "Financial reforms",
+  "text": "Every payment has NIUM's milestone certificate, or joint verification for supplies, behind it",
+  "proof": "Certificate",
+  "scope": "project",
+  "when": "Each payment",
+  "basis": "Contract: C5 p57-58, p80-81"
+ },
+ {
+  "no": 6,
+  "reform": "Financial reforms",
+  "text": "Revenue baseline and approved revenue model are on record, and gains are shown against them",
+  "proof": "Baseline note, revenue report",
+  "scope": "project",
+  "when": "At KD 1 and KD 7",
+  "basis": "Contract: RFP p10; C5 p55, p59"
+ },
+ {
+  "no": 7,
+  "reform": "Labour and safety standards",
+  "text": "Workers have safety gear for height and electrical work, there is no child or forced labour, and accidents are reported within 24 hours",
+  "proof": "Photos, accident reports",
+  "scope": "project",
+  "when": "At each milestone",
+  "basis": "Advice"
+ },
+ {
+  "no": 8,
+  "reform": "Dig-once approach",
+  "text": "Before digging, utility owners agree, residents get 48 hours' notice and other planned works are checked with the ULB; power and fibre then share one trench with a spare duct",
+  "proof": "Clearance letters, notice, photo before filling",
+  "scope": "ulb",
+  "when": "Before digging",
+  "basis": "Advice"
+ },
+ {
+  "no": 9,
+  "reform": "Technology integration",
+  "text": "Smart poles built and working, out of 200",
+  "proof": "Pole records",
+  "scope": "auto",
+  "when": "Automatic",
+  "basis": "Contract: C5 p68"
+ },
+ {
+  "no": 10,
+  "reform": "Technology integration",
+  "text": "Cameras installed, connected and working, out of 9,598; new models certified (STQC)",
+  "proof": "Camera records, certificates",
+  "scope": "auto",
+  "when": "Automatic",
+  "basis": "Contract: C5 p14, p70"
+ },
+ {
+  "no": 11,
+  "reform": "Technology integration",
+  "text": "26 ULBs connected, and the Khammam and Hyderabad command centres working",
+  "proof": "Network and centre records",
+  "scope": "auto",
+  "when": "Automatic",
+  "basis": "Contract: C5 p49, p55"
+ },
+ {
+  "no": 12,
+  "reform": "Technology integration",
+  "text": "Applications (18+) and AI functions (18+) built and in use",
+  "proof": "Software records",
+  "scope": "auto",
+  "when": "Automatic",
+  "basis": "Contract: C5 p55"
+ },
+ {
+  "no": 13,
+  "reform": "Citizen engagement",
+  "text": "90% of complaints resolved within 7 days, and urgent ones, such as a live wire or leaning pole, within 24 hours",
+  "proof": "Complaint records",
+  "scope": "ulb",
+  "when": "Continuous",
+  "basis": "Advice"
+ },
+ {
+  "no": 14,
+  "reform": "Environmental safeguards",
+  "text": "Old equipment, batteries and debris are disposed of properly, and trees are protected",
+  "proof": "Disposal receipts, photos",
+  "scope": "ulb",
+  "when": "When work there ends",
+  "basis": "Advice"
+ },
+ {
+  "no": 15,
+  "reform": "Sustainable operation and maintenance",
+  "text": "Handover file is complete: as-built positions, manuals, licences, and the electricity connection with a named bill payer",
+  "proof": "Handover file",
+  "scope": "ulb",
+  "when": "Once",
+  "basis": "Contract: C5 p19, p55"
+ },
+ {
+  "no": 16,
+  "reform": "Future-ready planning",
+  "text": "NIUM holds the source code, data in open formats, and the security clearance certificate",
+  "proof": "Escrow receipt, sample export, certificate",
+  "scope": "project",
+  "when": "Before Go-Live",
+  "basis": "Contract: RFP p20; C1 p7; C5 p81"
+ }
+]

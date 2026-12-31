@@ -1,0 +1,236 @@
+[
+ {
+  "code": "B1",
+  "kind": "application",
+  "name": "Property Tax Self-Assessment (House Tax)",
+  "description": "Collection monitoring and revenue analytics"
+ },
+ {
+  "code": "B2",
+  "kind": "application",
+  "name": "Property Tax (Vacant Land)",
+  "description": "Map link and revenue analytics"
+ },
+ {
+  "code": "B3",
+  "kind": "application",
+  "name": "IGRS Auto-Mutation",
+  "description": "Automatic change of ownership from registration records"
+ },
+ {
+  "code": "B4",
+  "kind": "application",
+  "name": "Water Tap Connections",
+  "description": "Service requests and their progress"
+ },
+ {
+  "code": "B5",
+  "kind": "application",
+  "name": "Trade License",
+  "description": "Compliance monitoring and revenue"
+ },
+ {
+  "code": "B6",
+  "kind": "application",
+  "name": "Trade License Renewal",
+  "description": "Automatic tracking of renewals"
+ },
+ {
+  "code": "B7",
+  "kind": "application",
+  "name": "Signage License for Advertisement",
+  "description": "Map tagging and permit monitoring"
+ },
+ {
+  "code": "B8",
+  "kind": "application",
+  "name": "Mobile Tower Approval",
+  "description": "Approval steps with map"
+ },
+ {
+  "code": "B9",
+  "kind": "application",
+  "name": "Building Permissions",
+  "description": "Approval steps and compliance"
+ },
+ {
+  "code": "B10",
+  "kind": "application",
+  "name": "Road Cutting Permissions",
+  "description": "Tracking with map"
+ },
+ {
+  "code": "B11",
+  "kind": "application",
+  "name": "Citizen Service Monitoring System",
+  "description": "Service performance and grievances"
+ },
+ {
+  "code": "B12",
+  "kind": "application",
+  "name": "Court Cases Monitoring System",
+  "description": "Case tracking"
+ },
+ {
+  "code": "B13",
+  "kind": "application",
+  "name": "Unified Birth and Death Registration",
+  "description": "Registration records and reports"
+ },
+ {
+  "code": "B14",
+  "kind": "application",
+  "name": "CDMA Data on Bhuvan Map",
+  "description": "Assets shown on the Bhuvan map"
+ },
+ {
+  "code": "B15",
+  "kind": "application",
+  "name": "Attendance Management System",
+  "description": "Staff attendance, shifts and leave"
+ },
+ {
+  "code": "B16",
+  "kind": "application",
+  "name": "GPS Tracking of Sanitation Vehicles",
+  "description": "Routes, missed trips and stoppages"
+ },
+ {
+  "code": "B17",
+  "kind": "application",
+  "name": "Additional application 1",
+  "description": "To be named by the stakeholders"
+ },
+ {
+  "code": "B18",
+  "kind": "application",
+  "name": "Additional application 2",
+  "description": "To be named by the stakeholders"
+ },
+ {
+  "code": "E1",
+  "kind": "ai",
+  "name": "Revenue Analytics",
+  "description": "Finds under-assessment, leakage and dues to recover"
+ },
+ {
+  "code": "E2",
+  "kind": "ai",
+  "name": "Traffic Intelligence",
+  "description": "Violations, congestion and incidents"
+ },
+ {
+  "code": "E3",
+  "kind": "ai",
+  "name": "Waste Optimisation",
+  "description": "Overflow, routes and illegal dumping"
+ },
+ {
+  "code": "E4",
+  "kind": "ai",
+  "name": "Water Analytics",
+  "description": "Leaks, bursts and illegal connections"
+ },
+ {
+  "code": "E5",
+  "kind": "ai",
+  "name": "GIS Analytics Application",
+  "description": "Ward-wise view of mapped assets"
+ },
+ {
+  "code": "E6",
+  "kind": "ai",
+  "name": "Building Permit AI",
+  "description": "Checks plans and finds deviations"
+ },
+ {
+  "code": "E7",
+  "kind": "ai",
+  "name": "WhatsApp Grievance NLP",
+  "description": "Sorts and routes complaints"
+ },
+ {
+  "code": "E8",
+  "kind": "ai",
+  "name": "GIS Change Detection",
+  "description": "Illegal construction and encroachment"
+ },
+ {
+  "code": "E9",
+  "kind": "ai",
+  "name": "Public Health AI",
+  "description": "Outbreak prediction and sanitation"
+ },
+ {
+  "code": "E10",
+  "kind": "ai",
+  "name": "Crowd Analytics",
+  "description": "Density and stampede risk"
+ },
+ {
+  "code": "E11",
+  "kind": "ai",
+  "name": "Cameras on GIS Analytics",
+  "description": "All cameras mapped and grouped"
+ },
+ {
+  "code": "E12",
+  "kind": "ai",
+  "name": "ANPR (Vehicle Recognition)",
+  "description": "Number plate reading"
+ },
+ {
+  "code": "E13",
+  "kind": "ai",
+  "name": "Environmental AI",
+  "description": "Air quality, flood and heat"
+ },
+ {
+  "code": "E14",
+  "kind": "ai",
+  "name": "Energy Management",
+  "description": "Meter analytics and streetlight savings"
+ },
+ {
+  "code": "E15",
+  "kind": "ai",
+  "name": "Asset Management AI",
+  "description": "Asset life and maintenance planning"
+ },
+ {
+  "code": "E16",
+  "kind": "ai",
+  "name": "Citizen Sentiment AI",
+  "description": "Reads feedback and social media"
+ },
+ {
+  "code": "E17",
+  "kind": "ai",
+  "name": "Financial Analytics AI",
+  "description": "Revenue forecasts and leakage"
+ },
+ {
+  "code": "E18",
+  "kind": "ai",
+  "name": "Court Case AI",
+  "description": "Litigation tracking and priority"
+ },
+ {
+  "code": "E19",
+  "kind": "ai",
+  "name": "Agentic AI Orchestration Layer",
+  "description": "Links the AI functions and alerts operators"
+ },
+ {
+  "code": "C-KMM",
+  "kind": "centre",
+  "name": "Khammam command centre",
+  "description": "Main command and control centre"
+ },
+ {
+  "code": "C-HYD",
+  "kind": "centre",
+  "name": "Hyderabad command centre (CDMA)",
+  "description": "State-level viewing and supervision"
+ }
+]

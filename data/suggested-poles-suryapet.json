@@ -1,0 +1,50 @@
+[
+ {
+  "code": "SP-SRP-01",
+  "place": "TGSRTC Hi-Tech bus stand",
+  "area": "Bus stand",
+  "why": "Long-distance passengers on the Hyderabad to Vijayawada road.",
+  "lat": 17.1522,
+  "lng": 79.62
+ },
+ {
+  "code": "SP-SRP-02",
+  "place": "TGSRTC New bus stand",
+  "area": "Bus stand",
+  "why": "Local passengers; the lane towards the hospitals starts here.",
+  "lat": 17.1505,
+  "lng": 79.6226
+ },
+ {
+  "code": "SP-SRP-03",
+  "place": "Main road centre junction",
+  "area": "Junction",
+  "why": "The most shops and offices around any junction in the 23 towns on the map.",
+  "lat": 17.14393,
+  "lng": 79.62137
+ },
+ {
+  "code": "SP-SRP-04",
+  "place": "Government (Area) Hospital",
+  "area": "Hospital",
+  "why": "Emergency access, SOS and lighting at night.",
+  "lat": 17.1418,
+  "lng": 79.607
+ },
+ {
+  "code": "SP-SRP-05",
+  "place": "Municipal office and Gandhi Park",
+  "area": "Public office",
+  "why": "Civic visitors and an evening walking crowd.",
+  "lat": 17.1386,
+  "lng": 79.6169
+ },
+ {
+  "code": "SP-SRP-06",
+  "place": "Jangaon X Roads, NH 65",
+  "area": "Town entry",
+  "why": "Main vehicle entry; best number plate site.",
+  "lat": 17.14959,
+  "lng": 79.60592
+ }
+]
